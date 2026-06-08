@@ -1,0 +1,195 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('./fonts/Roboto-ExtraLight.ttf');
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url(./fonts/Roboto_Condensed-Regular.ttf);
+}
+body{
+    font-family: 'Roboto';
+    line-height: 1.5;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 200px 3fr;
+    grid-template-rows: 160px 3fr;
+    grid-template-areas: "sidebar header"
+                         "sidebar main";
+}
+/*--------------------header----------------------*/
+header{
+    background-color:white;
+    grid-area: header;
+    padding: 20px;
+    box-shadow: 5px 5px 10px gray;
+}
+header .input{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+header .notification{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+header .profil{
+    background-color:orange;
+    border-radius: 50%;
+    padding: 5px;
+}
+header input{
+    width: 700px;
+    height: 35px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgb(235, 229, 229);
+    border: none;
+}
+header .recherche img{
+    margin-right:15px;
+    width: 25px;
+}
+header .nav{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .nav .identifi{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+header .nav .identifi .photo{
+    background-color:orange;
+    border-radius: 50%;
+    padding: 5px;
+}
+header .nav .lien button{
+    padding: 10px;
+    margin: 0 0 0 20px;
+    border-radius:20px;
+    width: 80px;
+    background-color:rgb(7, 129, 243);
+    border: none;
+    color: white;
+}
+/*---------------------header---------------------*/
+/*----------------------main---------------------*/
+main{
+    background-color:rgb(7, 129, 243);
+    grid-area: sidebar;
+    color: white;
+    padding: 20px;
+}
+main .titre{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+main .part1{
+    margin-bottom:30px ;
+}
+main .part1 .home, .profile, .message, .history, .tasks, .history,.communities{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+main .part2 .settings,.support,.privacy{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+/*---------------------main----------------------*/
+/*---------------------aside----------------------*/
+aside{
+    background-color: rgb(235, 229, 229);
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+aside .contenu{
+    display: flex;
+    justify-content: space-between;
+}
+aside .tete{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+aside .projet{
+    display: grid;
+    grid-template-columns:350px 350px;
+    grid-template-rows: 300px 300px 300px;
+    gap: 20px;
+}
+aside .annou{
+    display: grid;
+    grid-template-columns: 350px;
+    grid-template-rows:1fr 1fr;
+    gap: 20px;
+}
+aside .projet .box{
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    border-left: 5px solid orange;
+    box-shadow: 5px 3px 10px gray;
+    padding: 20px;
+}
+aside .projet .box .icone{
+    /*background-color: brown;*/
+    text-align: right;
+    position: relative;
+    top: 100px;
+}
+aside .projet .box .icone img{
+    margin: 0px 0px 0px 20px;
+}
+aside .projet .box p{
+    color: gray;
+}
+aside .annou .box1, .box2{
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    box-shadow: 5px 3px 10px gray;
+}
+aside .annou .box1, .box2{
+    padding: 20px;
+}
+aside .annou .box1 hr{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(238, 232, 232);
+}
+aside .annou .box1  p{
+    color: gray;
+}
+aside .annou .image{
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border-radius: 50%;
+    padding: 5px;
+    text-align: center;
+}
+aside .annou .div1{
+    display: flex;
+    gap: 20px;
+}
+aside .annou .div1 div{
+    margin-bottom: 30px;
+}
